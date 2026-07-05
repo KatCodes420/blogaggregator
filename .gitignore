@@ -1,0 +1,13 @@
+# binaries
+*.exe
+*.out
+*.exe~
+*.test
+/bin/
+/dist/
+.vscode/
+.idea/
+.DS_Store
+*.log
+.env
+vendor/
